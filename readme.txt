@@ -13,6 +13,7 @@ Embed your Obenlo Public Page and bookable services, experiences, stays, rentals
 Obenlo Booking lets businesses embed their live Obenlo Public Page (`https://obenlo.com/@yourhandle/`) on their WordPress website with a single shortcode.
 
 **Why Obenlo Booking?**
+
 * **Free Public Page ($0/mo):** Launch or claim your Obenlo Host Profile at [obenlo.com](https://obenlo.com/host-dashboard/) with zero upfront monthly fees.
 * **Real-Time Direct Booking:** Accept appointments, classes, experiences, rentals, events, and stays right from your WordPress pages.
 * **0% Guest Booking Fees & Direct Payouts:** Keep bookings seamless with automated payouts via Stripe and PayPal.
